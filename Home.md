@@ -18,8 +18,7 @@ To run the CMD experiments, first install the following software.
 * [iBench](iBench-Installation)
 * [CMD](CMD-Installation)
 
-## Data
+## Experiments
 
-Download the experiment data.
-* [iBench data](iBench-Data)
-* [Amalgam data](Amalgam-Data)
+* [iBench](iBench)
+* [Amalgam](Amalgam)
