@@ -2,7 +2,8 @@ To run the CMD experiments, please install all prerequisites.  More recent versi
 
 # Java
 
-[Java Development Kit](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) 7.
+* [Java Development Kit](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) 7.  * [Ant](http://ant.apache.org) 1.9.6
+* [Maven](https://maven.apache.org/what-is-maven.html) 3.3.9 
 
 # Clojure 
 
