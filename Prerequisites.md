@@ -11,4 +11,5 @@ To run the CMD experiments, please install all prerequisites.  More recent versi
 
 # Python
 * [Anaconda](https://www.continuum.io/downloads) Python 2.7
+* [psycopg](http://initd.org/psycopg/) 2.6.2
 * [Ruffus](http://www.ruffus.org.uk) 2.6.3
