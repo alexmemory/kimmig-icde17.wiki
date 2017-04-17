@@ -15,5 +15,5 @@
 # macloader
 
 1. Download and uncompress [macloader](https://linqs-data.soe.ucsc.edu/project/cmd/macloader.tgz).
-1. Set environment variable `MACLOADER_HOME` to the location of `macloader` directory.
+1. Set environment variable `MACLOADER_HOME` to the location of the `macloader` directory.
 
