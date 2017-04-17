@@ -20,3 +20,6 @@ To run the CMD experiments, first install the following software.
 
 ## Data
 
+Download the experiment data.
+* [iBench data](iBench-Data)
+* [Amalgam data](Amalgam-Data)
