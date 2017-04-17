@@ -1,4 +1,4 @@
-[iBench](http://dblab.cs.toronto.edu/project/iBench/) is an integration benchmark.  We use it to generate mapping scenarios.
+[iBench](http://dblab.cs.toronto.edu/project/iBench/) is an integration benchmark.  We use it to generate mapping scenarios to test CMD.
 
 # iBench
 
