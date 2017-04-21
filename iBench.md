@@ -1,5 +1,5 @@
 Download, configure and run the iBench experiments.
-1. Download and uncompress [xProUni.tgz](https://linqs-data.soe.ucsc.edu/project/cmd/xProUni.tgz).
+1. Download and uncompress [xProUni.tgz](https://linqs-data.soe.ucsc.edu/project/cmd/xProUni.tgz).  The resulting `xProUni` folder contains the parameter settings for the iBench experiments and hold the results of the experiments.
 2. Edit `cmd/config/pipeline/icde17.yaml`:
   * Set `pipelines_dir` to the directory now containing `xProUni`
   * Set `user` under `permdbms` to the user name you chose when installing Perm.
