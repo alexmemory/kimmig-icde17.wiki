@@ -3,6 +3,7 @@
 # iBench
 
 1. Clone [iBench](https://bitbucket.org/alex_memory/ibench) (slightly modified from the standard version)
+1. `cd ibench; mkdir bin`
 1. `ant mvn-install`
 
 # Perm
