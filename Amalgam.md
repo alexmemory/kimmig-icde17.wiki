@@ -1,4 +1,4 @@
 Download and uncompress [amalgam.tgz](https://linqs-data.soe.ucsc.edu/project/cmd/amalgam.tgz).  Within the resulting directory, the `spec` folder contains the Amalgam scenario and results from CMD as well as the baseline approach.  The `ibench` folder contains the schema, the `sys/stardi/in.csv` file is the results of CMD and `sys/stardi_allCand/in.csv` is the results of the baseline.  The data example, in Spicy format, is in the `spicy` directory. The original source instance is available in `cmd/data/Amalgam/data1_sample`.  To run the experiment:
 1. Within the `xProUni` directory used in the [iBench](iBench) experiments, replace the original `xPro/corTgtDev02JnFx2AmalgSmalFxtAdcr` directory (which contains no schema or instance data) with the new directory.
 1. Uncomment `corTgtDev02JnFx2AmalgSmalFxtAdcr` in `cmd/config/pipeline/icde17.yaml`
-1. Run `cmd/scripts/pipeline/icde17.xh`.
+1. Run `cmd/scripts/pipeline/icde17.sh`.
