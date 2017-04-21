@@ -8,7 +8,7 @@
 # Perm
 
 1. Install [Perm](https://github.com/IITDBGroup/perm).  
-1. Follow the instructions to create a database in Perm, with one modification: Instead of creating one `test` database, create ten databases named `scratch00` through `scratch09`.  Multiple databases are needed to run experiment scenarios is parallel.
+1. Follow the instructions to create a database in Perm, with one modification: Instead of creating one `test` database, create one database named `scratch00`.
 
 *Troubleshooting:* To avoid errors with indexes in Postgres, you may need to modify the `configure` command during installation as follows: `./configure --with-libxml --with-libxslt CFLAGS="-fno-aggressive-loop-optimizations"`
  
